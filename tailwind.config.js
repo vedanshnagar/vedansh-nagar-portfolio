@@ -4,7 +4,9 @@ export default {
   theme: {
     extend: {
       fontFamily: { sans: ["Kanit", "sans-serif"] },
+      boxShadow: { nav: "var(--shadow-navbar)" },
       colors: {
+        white: "rgb(var(--color-white-rgb) / <alpha-value>)",
         background: "rgb(var(--color-background-rgb) / <alpha-value>)",
         foreground: "rgb(var(--color-foreground-rgb) / <alpha-value>)",
         accent: "rgb(var(--color-accent-rgb) / <alpha-value>)",
