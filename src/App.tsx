@@ -7,7 +7,7 @@ import Footer from "./sections/Footer";
 
 function App() {
   return (
-    <div className="bg-[#0C0C0C]" style={{ overflowX: "clip" }}>
+    <div className="bg-background" style={{ overflowX: "clip" }}>
       <HeroSection />
       <ResumeSection />
       <AboutSection />
