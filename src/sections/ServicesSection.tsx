@@ -1,71 +1,41 @@
 import FadeIn from "../components/FadeIn";
 
-const SERVICES = [
-  { number: "01", name: "Languages", description: "Python, JavaScript, HTML, CSS." },
-  { number: "02", name: "Frameworks & Libraries", description: "Tailwind CSS, Typed.js." },
-  { number: "03", name: "Tools", description: "Git, GitHub Actions, Gradle, Vercel." },
-  { number: "04", name: "Minecraft", description: "Minecraft Java, Fabric modding, modpacks and texture packs." },
-  { number: "05", name: "Design & Video", description: "Illustrator, Photoshop, After Effects, Premiere Pro, Adobe Creative Suite." },
-  { number: "06", name: "Community", description: "Discord server management." },
+const GROUPS = [
+  { title: "Programming languages", items: ["C", "C#", "C++", "Java", "JavaScript", "TypeScript", "Python", "Kotlin", "Rust", "HTML5", "CSS3"] },
+  { title: "Web & frameworks", items: ["React", "Next.js", "Node.js", "Vite", "Tailwind CSS", "Three.js"] },
+  { title: "Cloud & platforms", items: ["AWS", "Microsoft Azure", "Google Cloud", "Cloudflare", "Vercel", "Netlify", "Oracle Cloud", "Firebase"] },
+  { title: "Databases", items: ["MongoDB", "MySQL", "Supabase", "Firebase"] },
+  { title: "Creative tools", items: ["Adobe Photoshop", "Adobe Illustrator", "After Effects", "Premiere Pro", "Lightroom", "Adobe Fonts", "Canva", "Figma", "GIMP", "Krita"] },
+  { title: "Development & other tools", items: ["Git", "GitHub", "Gradle", "Swagger", "Raspberry Pi"] },
+  { title: "Creative & gaming ecosystem", items: ["Minecraft Java", "Fabric", "Epic Games", "Steam", "PlayStation Network", "Xbox", "Riot Games", "Ubisoft", "Unreal Engine", "Unity", "AMD", "NVIDIA"] },
 ];
 
-const ServicesSection = () => {
-  return (
-    <section
-      id="skills"
-      className="bg-white rounded-t-[40px] sm:rounded-t-[50px] md:rounded-t-[60px] px-5 sm:px-8 md:px-10 py-20 sm:py-24 md:py-32"
-    >
-      <FadeIn delay={0} y={40}>
-        <h2
-          className="text-[#0C0C0C] font-black uppercase text-center mb-16 sm:mb-20 md:mb-28"
-          style={{ fontSize: "clamp(3rem, 12vw, 160px)" }}
-        >
-          Skills
+const SkillsSection = () => (
+  <section id="skills" className="bg-[#F1F2F0] text-[#101113] rounded-t-[36px] sm:rounded-t-[52px] px-5 sm:px-8 md:px-10 py-20 sm:py-28">
+    <div className="max-w-6xl mx-auto">
+      <FadeIn delay={0} y={35}>
+        <p className="text-[#62666B] uppercase tracking-[0.28em] text-xs sm:text-sm mb-5 text-center">Tools I work with and explore</p>
+        <h2 className="font-black uppercase text-center leading-[0.9] tracking-tight mb-14 sm:mb-20" style={{ fontSize: "clamp(3.5rem, 11vw, 9rem)" }}>
+          Tech stack<span className="text-[#B600A8]">.</span>
         </h2>
       </FadeIn>
-
-      <div className="max-w-5xl mx-auto">
-        {SERVICES.map((service, i) => (
-          <FadeIn key={service.number} delay={i * 0.1} y={30}>
-            <div
-              className="flex items-start gap-6 sm:gap-10 py-8 sm:py-10 md:py-12"
-              style={{
-                borderBottom:
-                  i !== SERVICES.length - 1
-                    ? "1px solid rgba(12, 12, 12, 0.15)"
-                    : undefined,
-                borderTop: i === 0 ? "1px solid rgba(12, 12, 12, 0.15)" : undefined,
-              }}
-            >
-              <div
-                className="text-[#0C0C0C] font-black flex-shrink-0"
-                style={{ fontSize: "clamp(3rem, 10vw, 140px)" }}
-              >
-                {service.number}
-              </div>
-              <div className="flex flex-col gap-3 sm:gap-4 justify-center">
-                <h3
-                  className="text-[#0C0C0C] font-medium uppercase"
-                  style={{ fontSize: "clamp(1rem, 2.2vw, 2.1rem)" }}
-                >
-                  {service.name}
-                </h3>
-                <p
-                  className="text-[#0C0C0C] font-light leading-relaxed max-w-2xl"
-                  style={{
-                    fontSize: "clamp(0.85rem, 1.6vw, 1.25rem)",
-                    opacity: 0.6,
-                  }}
-                >
-                  {service.description}
-                </p>
+      <div className="grid md:grid-cols-2 gap-x-12">
+        {GROUPS.map((group, i) => (
+          <FadeIn key={group.title} delay={i * 0.05} y={22}>
+            <div className="py-7 border-t border-black/15">
+              <h3 className="text-sm sm:text-base font-semibold uppercase tracking-[0.13em] mb-4">{group.title}</h3>
+              <div className="flex flex-wrap gap-2">
+                {group.items.map((item) => (
+                  <span key={item} className="px-3 py-2 rounded-full border border-black/15 text-sm text-[#34383D] bg-white/70">{item}</span>
+                ))}
               </div>
             </div>
           </FadeIn>
         ))}
       </div>
-    </section>
-  );
-};
+      <p className="text-center text-xs text-[#74787D] mt-8">A broad snapshot of technologies and creative tools I've used, tried or explored.</p>
+    </div>
+  </section>
+);
 
-export default ServicesSection;
+export default SkillsSection;
