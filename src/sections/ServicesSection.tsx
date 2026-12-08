@@ -7,7 +7,7 @@ const GROUPS = [
   { title: "Databases", items: ["MongoDB", "MySQL", "Supabase", "Firebase"] },
   { title: "Creative tools", items: ["Adobe Photoshop", "Adobe Illustrator", "After Effects", "Premiere Pro", "Lightroom", "Adobe Fonts", "Canva", "Figma", "GIMP", "Krita"] },
   { title: "Development & other tools", items: ["Git", "GitHub", "Gradle", "Swagger", "Raspberry Pi"] },
-  { title: "Creative & gaming ecosystem", items: ["Minecraft Java", "Fabric", "Epic Games", "Steam", "PlayStation Network", "Xbox", "Riot Games", "Ubisoft", "Unreal Engine", "Unity", "AMD", "NVIDIA"] },
+  { title: "Creative platforms & ecosystem", items: ["Dribbble", "Meta", "Adobe", "Minecraft Java", "Fabric", "Epic Games", "Steam", "PlayStation Network", "Xbox", "Riot Games", "Ubisoft", "Unreal Engine", "Unity", "AMD", "NVIDIA", "Uber"] },
 ];
 
 const SkillsSection = () => (
