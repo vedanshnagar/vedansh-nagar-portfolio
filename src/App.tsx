@@ -1,7 +1,6 @@
 import HeroSection from "./sections/HeroSection";
 import ResumeSection from "./sections/ResumeSection";
 import AboutSection from "./sections/AboutSection";
-import ProjectsSection from "./sections/ProjectsSection";
 import ServicesSection from "./sections/ServicesSection";
 import ContactSection from "./sections/ContactSection";
 import Footer from "./sections/Footer";
@@ -12,7 +11,6 @@ function App() {
       <HeroSection />
       <ResumeSection />
       <AboutSection />
-      <ProjectsSection />
       <ServicesSection />
       <ContactSection />
       <Footer />
