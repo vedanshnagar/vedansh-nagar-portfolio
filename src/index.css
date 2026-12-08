@@ -34,7 +34,6 @@
 html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
 body,
 #root { margin: 0; padding: 0; background: var(--color-background); font-family: "Kanit", sans-serif; }
-
 .section-anchor { scroll-margin-top: 6rem; }
 
 .hero-heading {
@@ -48,7 +47,6 @@ body,
 ::-webkit-scrollbar { width: 8px; }
 ::-webkit-scrollbar-track { background: var(--color-background); }
 ::-webkit-scrollbar-thumb { background: var(--color-scrollbar); border-radius: 8px; }
-
 *:focus-visible { outline: 2px solid var(--color-foreground); outline-offset: 4px; }
 
 @media (prefers-reduced-motion: reduce) {
