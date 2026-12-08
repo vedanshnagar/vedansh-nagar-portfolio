@@ -27,14 +27,14 @@ const ResumeSection = () => (
     <FadeIn delay={0} y={40}>
       <h2
         className="hero-heading font-black uppercase leading-none tracking-tight"
-        style={{ fontSize: "clamp(3rem, 12vw, 160px)" }}
+        style={{ fontSize: "clamp(2.65rem, 11vw, 160px)" }}
       >
         Resume
       </h2>
     </FadeIn>
     <FadeIn delay={0.1} y={30}>
       <p
-        className="text-foreground font-medium leading-relaxed max-w-[620px]"
+        className="w-full max-w-[620px] px-1 text-foreground font-medium leading-relaxed"
         style={{ fontSize: "clamp(1rem, 2vw, 1.35rem)" }}
       >
         Education, experience, projects, skills and certifications, all in one page.
