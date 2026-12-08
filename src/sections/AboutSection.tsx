@@ -20,7 +20,7 @@ const AboutSection = () => {
         x={-80}
         y={0}
         duration={0.9}
-        className="absolute left-[2%] top-[5%] z-0 hidden w-[120px] sm:block sm:w-[140px] md:left-[4%] md:w-[210px]"
+        className="absolute left-[2%] top-[5%] z-0 hidden w-[120px] lg:block lg:w-[180px] xl:left-[4%] xl:w-[210px]"
       >
         <img src={`${IMG_BASE}/moon_icon.11395d36.png`} alt="" className="w-full h-auto" />
       </FadeIn>
@@ -30,7 +30,7 @@ const AboutSection = () => {
         x={80}
         y={0}
         duration={0.9}
-        className="absolute right-[2%] top-[5%] z-0 hidden w-[120px] sm:block sm:w-[140px] md:right-[4%] md:w-[210px]"
+        className="absolute right-[2%] top-[5%] z-0 hidden w-[120px] lg:block lg:w-[180px] xl:right-[4%] xl:w-[210px]"
       >
         <img src={`${IMG_BASE}/lego_icon-1.703bb594.png`} alt="" className="w-full h-auto" />
       </FadeIn>
@@ -40,7 +40,7 @@ const AboutSection = () => {
         x={-80}
         y={0}
         duration={0.9}
-        className="absolute bottom-[8%] left-[3%] z-0 hidden w-[100px] sm:block sm:w-[120px] md:left-[10%] md:w-[180px]"
+        className="absolute bottom-[8%] left-[3%] z-0 hidden w-[100px] lg:block lg:w-[150px] xl:left-[10%] xl:w-[180px]"
       >
         <img src={`${IMG_BASE}/p59_1.4659672e.png`} alt="" className="w-full h-auto" />
       </FadeIn>
@@ -50,13 +50,13 @@ const AboutSection = () => {
         x={80}
         y={0}
         duration={0.9}
-        className="absolute bottom-[8%] right-[3%] z-0 hidden w-[130px] sm:block sm:w-[150px] md:right-[10%] md:w-[220px]"
+        className="absolute bottom-[8%] right-[3%] z-0 hidden w-[130px] lg:block lg:w-[180px] xl:right-[10%] xl:w-[220px]"
       >
         <img src={`${IMG_BASE}/Group_134-1.2e04f3ce.png`} alt="" className="w-full h-auto" />
       </FadeIn>
 
       {/* Central content */}
-      <div className="relative z-10 mx-auto flex w-full max-w-4xl flex-col items-center gap-8 px-1 text-center sm:gap-12 md:gap-16">
+      <div className="relative z-10 mx-auto flex w-full max-w-4xl min-w-0 flex-col items-center gap-8 px-1 text-center sm:gap-10 md:gap-16">
         <FadeIn delay={0} y={40}>
           <h2
             className="hero-heading font-black uppercase leading-none tracking-tight"
