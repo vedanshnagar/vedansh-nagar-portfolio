@@ -51,7 +51,7 @@ const ResumeSection = () => (
             background:
               "linear-gradient(123deg, var(--color-gradient-start) 7%, var(--color-accent) 37%, var(--color-gradient-mid) 72%, var(--color-gradient-end) 100%)",
             boxShadow: "0px 4px 4px var(--shadow-accent), 4px 4px 12px var(--color-gradient-shadow) inset",
-            outline: "2px solid white",
+            outline: "2px solid var(--color-white)",
             outlineOffset: "-3px",
           }}
         >
@@ -61,7 +61,7 @@ const ResumeSection = () => (
           href={RESUME_URL}
           download="Vedansh_Nagar_Resume.pdf"
           onClick={handleDownload}
-          className={`${btn} border-2 border-[#D7E2EA] !text-[#D7E2EA] hover:bg-[#D7E2EA]/10`}
+          className={`${btn} border-2 border-foreground !text-foreground hover:bg-foreground/10`}
         >
           Download Resume
         </a>
