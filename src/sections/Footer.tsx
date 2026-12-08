@@ -1,5 +1,5 @@
 const Footer = () => (
-  <footer className="bg-background flex justify-between items-center px-6 md:px-10 py-6 border-t border-foreground/15 text-foreground text-sm sm:text-base">
+  <footer className="flex w-full flex-wrap items-center justify-between gap-4 border-t border-foreground/15 bg-background px-5 py-6 text-sm text-foreground sm:px-8 sm:text-base md:px-10">
     <span>© 2026 Vedansh</span>
     <a href="#" className="uppercase tracking-wider hover:opacity-70 transition-opacity">
       ↑ Top
