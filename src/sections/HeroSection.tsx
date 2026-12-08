@@ -44,10 +44,15 @@ const HeroSection = () => {
         toggleRef.current?.focus();
       }
     };
+    const handleOutsideClick = (event: PointerEvent) => {
+      if (event.target instanceof Element && !event.target.closest("nav")) setMenuOpen(false);
+    };
     document.addEventListener("keydown", handleKeyDown);
+    document.addEventListener("pointerdown", handleOutsideClick);
     return () => {
       document.body.style.overflow = previousOverflow;
       document.removeEventListener("keydown", handleKeyDown);
+      document.removeEventListener("pointerdown", handleOutsideClick);
     };
   }, [menuOpen]);
 
@@ -76,10 +81,7 @@ const HeroSection = () => {
             {menuOpen ? <X size={20} aria-hidden="true" /> : <Menu size={20} aria-hidden="true" />}
           </button>
         </div>
-        {menuOpen && (
-          <button type="button" aria-label="Close navigation menu" className="fixed inset-0 -z-10 bg-background/80 sm:hidden" onClick={closeMenu} />
-        )}
-        <div id="mobile-navigation" className={`mx-auto mt-2 max-w-6xl overflow-hidden rounded-2xl border border-foreground/10 bg-background/95 p-2 shadow-[0_8px_35px_rgba(0,0,0,0.12)] backdrop-blur-md transition-all duration-200 sm:hidden ${menuOpen ? "visible translate-y-0 opacity-100" : "invisible -translate-y-2 opacity-0"}`} aria-hidden={!menuOpen}>
+        <div id="mobile-navigation" className={`mx-auto mt-2 max-w-6xl overflow-hidden rounded-2xl border border-foreground/10 bg-background/95 p-2 shadow-[0_8px_35px_rgba(0,0,0,0.12)] backdrop-blur-md transition-all duration-200 sm:hidden ${menuOpen ? "pointer-events-auto visible translate-y-0 opacity-100" : "pointer-events-none invisible -translate-y-2 opacity-0"}`} aria-hidden={!menuOpen}>
           {NAV_LINKS.map((link) => (
             <a key={link.id} href={`#${link.id}`} tabIndex={menuOpen ? 0 : -1} onClick={closeMenu} className={`block rounded-xl px-4 py-3 text-sm font-medium uppercase tracking-[0.08em] ${activeSection === link.id ? "bg-foreground/10 text-foreground" : "text-muted-light hover:bg-foreground/10 hover:text-foreground"}`}>{link.label}</a>
           ))}
