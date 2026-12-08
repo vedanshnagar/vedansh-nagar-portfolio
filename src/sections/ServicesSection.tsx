@@ -28,7 +28,7 @@ const ServicesSection = () => {
 
   return (
     <section id="skills" className="section-anchor relative overflow-hidden rounded-t-[40px] bg-background px-5 py-20 text-foreground sm:rounded-t-[50px] sm:px-8 sm:py-24 md:rounded-t-[60px] md:px-10 md:py-32">
-      <div className="relative z-10 mx-auto max-w-6xl">
+      <div className="relative z-10 mx-auto w-full max-w-6xl min-w-0">
         <FadeIn delay={0} y={35}>
           <div className="mb-10 flex flex-col gap-6 md:mb-12 md:flex-row md:items-end md:justify-between">
             <div>
@@ -36,7 +36,7 @@ const ServicesSection = () => {
                 <span className="h-px w-8 bg-accent" />
                 <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-muted-light sm:text-xs">My toolkit</p>
               </div>
-              <h2 className="hero-heading font-black uppercase leading-[0.88] tracking-tight" style={{ fontSize: "clamp(3.5rem, 10vw, 8.5rem)" }}>
+              <h2 className="hero-heading font-black uppercase leading-[0.88] tracking-tight" style={{ fontSize: "clamp(2.75rem, 9.5vw, 8.5rem)" }}>
                 Tech stack<span className="text-accent">.</span>
               </h2>
             </div>
