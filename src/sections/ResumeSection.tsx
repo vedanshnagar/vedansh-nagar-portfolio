@@ -22,7 +22,7 @@ const handleDownload = async (e: React.MouseEvent<HTMLAnchorElement>) => {
 const ResumeSection = () => (
   <section
     id="resume"
-    className="section-anchor relative flex flex-col items-center justify-center text-center px-5 sm:px-8 md:px-10 pt-24 sm:pt-32 md:pt-40 pb-10 gap-10 sm:gap-14"
+    className="section-anchor relative flex w-full flex-col items-center justify-center gap-8 px-5 pb-12 pt-28 text-center sm:gap-12 sm:px-8 sm:pb-16 sm:pt-32 md:gap-14 md:px-10 md:pt-40"
   >
     <FadeIn delay={0} y={40}>
       <h2
@@ -41,7 +41,7 @@ const ResumeSection = () => (
       </p>
     </FadeIn>
     <FadeIn delay={0.2} y={30}>
-      <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
+      <div className="flex w-full flex-col flex-wrap items-center justify-center gap-3 sm:w-auto sm:flex-row sm:gap-6">
         <a
           href={RESUME_URL}
           target="_blank"
