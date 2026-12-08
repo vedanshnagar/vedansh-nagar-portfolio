@@ -99,7 +99,7 @@ const HeroSection = () => {
       </div>
 
       <Magnet padding={150} strength={3} activeTransition="transform 0.3s ease-out" inactiveTransition="transform 0.6s ease-in-out" className="absolute bottom-[calc(6.5rem+env(safe-area-inset-bottom))] left-1/2 z-10 h-[clamp(220px,40svh,320px)] w-[clamp(190px,64vw,245px)] -translate-x-1/2 sm:bottom-0 sm:h-auto sm:max-h-none sm:w-[min(34vw,300px)] lg:w-[340px]">
-        <FadeIn delay={0.6} y={30}>
+        <FadeIn delay={0.6} y={30} className="flex h-full w-full items-end justify-center">
           <img src={avatar} alt="Vedansh portrait" className="pointer-events-none h-full w-full select-none object-contain object-bottom sm:h-auto" draggable={false} />
         </FadeIn>
       </Magnet>
