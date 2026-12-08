@@ -78,7 +78,7 @@ const ServicesSection = () => {
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 sm:gap-4">
             {techStack.map((category, index) => (
               <FadeIn key={category.id} delay={index * 0.04} y={24}>
-                <article className="group relative h-full min-h-[210px] overflow-hidden rounded-2xl border border-foreground/15 bg-background p-5 transition-colors duration-300 hover:border-foreground/30 sm:p-6">
+                <article className="group relative h-full min-h-[210px] overflow-hidden rounded-2xl border border-foreground/15 bg-foreground/5 p-5 transition-colors duration-300 hover:border-foreground/30 sm:p-6">
                   <div className="mb-7">
                     <p className="mb-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-light">{category.description}</p>
                     <h3 className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">{category.title}</h3>
@@ -87,7 +87,7 @@ const ServicesSection = () => {
                     {category.technologies.map((technology) => {
                       const matches = !normalizedQuery || technology.toLowerCase().includes(normalizedQuery);
                       return (
-                        <span key={technology} className={`rounded-lg border px-3 py-2 text-[11px] font-medium transition-colors sm:text-xs ${matches ? normalizedQuery ? "border-accent bg-accent/15 text-foreground" : "border-foreground/15 bg-foreground/5 text-foreground" : "border-foreground/10 bg-background text-muted-light opacity-35"}`}>
+                        <span key={technology} className={`rounded-lg border px-3 py-2 text-[11px] font-medium transition-colors sm:text-xs ${matches ? normalizedQuery ? "border-accent bg-accent/15 text-foreground" : "border-foreground/15 bg-foreground/10 text-foreground" : "border-foreground/10 bg-background text-muted-light opacity-35"}`}>
                           {technology}
                         </span>
                       );
