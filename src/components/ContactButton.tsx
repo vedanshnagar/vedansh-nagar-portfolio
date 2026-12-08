@@ -12,7 +12,7 @@ const ContactButton = ({ className = "" }: ContactButtonProps) => {
           "linear-gradient(123deg, var(--color-gradient-start) 7%, var(--color-accent) 37%, var(--color-gradient-mid) 72%, var(--color-gradient-end) 100%)",
         boxShadow:
           "0px 4px 4px var(--shadow-accent), 4px 4px 12px var(--color-gradient-shadow) inset",
-        outline: "2px solid white",
+        outline: "2px solid var(--color-white)",
         outlineOffset: "-3px",
       }}
     >
