@@ -34,7 +34,7 @@ const ResumeSection = () => (
     </FadeIn>
     <FadeIn delay={0.1} y={30}>
       <p
-        className="text-[#D7E2EA] font-medium leading-relaxed max-w-[620px]"
+        className="text-foreground font-medium leading-relaxed max-w-[620px]"
         style={{ fontSize: "clamp(1rem, 2vw, 1.35rem)" }}
       >
         Education, experience, projects, skills and certifications, all in one page.
