@@ -12,7 +12,7 @@ const AboutSection = () => {
   return (
     <section
       id="about"
-      className="relative min-h-screen flex items-center justify-center px-5 sm:px-8 md:px-10 py-20 overflow-hidden"
+      className="section-anchor relative min-h-screen flex items-center justify-center px-5 sm:px-8 md:px-10 py-20 overflow-hidden"
     >
       {/* Decorative corner images */}
       <FadeIn
