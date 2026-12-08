@@ -68,23 +68,23 @@ const HeroSection = () => {
 
   return (
     <section id="top" className="section-anchor relative flex min-h-[100svh] flex-col overflow-x-clip pb-2">
-      <FadeIn delay={0} y={-20} as="nav" className="fixed inset-x-0 top-0 z-50 px-3 sm:px-5" style={{ paddingTop: "calc(1rem + env(safe-area-inset-top))", paddingLeft: "calc(1rem + env(safe-area-inset-left))", paddingRight: "calc(1rem + env(safe-area-inset-right))" }}>
-        <div ref={menuContainerRef} className="mx-auto w-full max-w-[1600px]">
-        <div className="flex w-full items-center justify-between gap-2 rounded-2xl border border-foreground/10 bg-background/85 px-3 py-3 shadow-nav backdrop-blur-xl sm:rounded-full sm:px-5 md:px-7">
+      <FadeIn delay={0} y={-20} as="nav" className="fixed inset-x-0 top-0 z-50 px-2 sm:px-3" style={{ paddingTop: "calc(1rem + env(safe-area-inset-top))", paddingLeft: "calc(1rem + env(safe-area-inset-left))", paddingRight: "calc(1rem + env(safe-area-inset-right))" }}>
+        <div ref={menuContainerRef} className="mx-auto w-full max-w-none">
+        <div className="flex w-full items-center justify-between gap-2 rounded-full border border-foreground/10 bg-background/90 px-3 py-2.5 shadow-nav backdrop-blur-xl sm:px-5 sm:py-3 md:px-7">
           <a href="#top" onClick={closeMenu} aria-label="Vedansh Nagar home" aria-current={activeSection === "top" ? "page" : undefined} className={`group flex shrink-0 items-center gap-2.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground ${activeSection === "top" ? "text-foreground" : ""}`}>
             <span className="flex h-8 w-8 items-center justify-center rounded-full border border-foreground/20 text-xs font-bold text-foreground transition-colors group-hover:border-accent">VN</span>
             <span className="hidden text-xs font-semibold uppercase tracking-[0.12em] text-foreground sm:block sm:text-sm">Vedansh Nagar</span>
           </a>
-          <div className="hidden min-w-0 items-center justify-end gap-1 md:flex lg:gap-2">
+          <div className="hidden min-w-0 flex-1 items-center justify-end gap-1 lg:flex lg:gap-2">
             {NAV_LINKS.map((link) => (
               <a key={link.id} href={`#${link.id}`} className={linkClass(link.id)} aria-current={activeSection === link.id ? "location" : undefined}>{link.label}</a>
             ))}
           </div>
-          <button ref={toggleRef} type="button" className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-foreground/20 text-foreground transition-colors hover:bg-foreground/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground md:hidden" onClick={() => setMenuOpen((open) => !open)} aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"} aria-expanded={menuOpen} aria-controls="mobile-navigation">
+          <button ref={toggleRef} type="button" className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-foreground/20 text-foreground transition-colors hover:bg-foreground/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground lg:hidden" onClick={() => setMenuOpen((open) => !open)} aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"} aria-expanded={menuOpen} aria-controls="mobile-navigation">
             {menuOpen ? <X size={20} aria-hidden="true" /> : <Menu size={20} aria-hidden="true" />}
           </button>
         </div>
-        <div id="mobile-navigation" className={`mx-auto mt-2 max-w-6xl overflow-hidden rounded-2xl border border-foreground/10 bg-background/95 p-2 shadow-nav backdrop-blur-md transition-all duration-200 motion-reduce:transition-none md:hidden ${menuOpen ? "pointer-events-auto visible translate-y-0 opacity-100" : "pointer-events-none invisible -translate-y-2 opacity-0"}`} aria-hidden={!menuOpen}>
+        <div id="mobile-navigation" className={`mx-auto mt-2 w-full overflow-hidden rounded-2xl border border-foreground/10 bg-background/95 p-2 shadow-nav backdrop-blur-md transition-all duration-200 motion-reduce:transition-none lg:hidden ${menuOpen ? "pointer-events-auto visible translate-y-0 opacity-100" : "pointer-events-none invisible -translate-y-2 opacity-0"}`} aria-hidden={!menuOpen}>
           {NAV_LINKS.map((link) => (
             <a key={link.id} href={`#${link.id}`} tabIndex={menuOpen ? 0 : -1} onClick={closeMenu} className={`block rounded-xl px-4 py-3 text-sm font-medium uppercase tracking-[0.08em] ${activeSection === link.id ? "bg-foreground/10 text-foreground" : "text-muted-light hover:bg-foreground/10 hover:text-foreground"}`}>{link.label}</a>
           ))}
@@ -98,13 +98,13 @@ const HeroSection = () => {
         </FadeIn>
       </div>
 
-      <Magnet padding={150} strength={3} activeTransition="transform 0.3s ease-out" inactiveTransition="transform 0.6s ease-in-out" className="absolute left-1/2 top-[48%] z-10 w-[min(58vw,240px)] -translate-x-1/2 -translate-y-1/2 sm:top-auto sm:bottom-0 sm:w-[min(34vw,300px)] sm:translate-y-0 lg:w-[340px]">
+      <Magnet padding={150} strength={3} activeTransition="transform 0.3s ease-out" inactiveTransition="transform 0.6s ease-in-out" className="absolute left-1/2 top-[47%] z-10 w-[min(52vw,205px)] -translate-x-1/2 -translate-y-1/2 sm:top-auto sm:bottom-0 sm:w-[min(34vw,300px)] sm:translate-y-0 lg:w-[340px]">
         <FadeIn delay={0.6} y={30}>
           <img src={avatar} alt="Vedansh portrait" className="pointer-events-none h-auto w-full select-none" draggable={false} />
         </FadeIn>
       </Magnet>
 
-      <div className="relative z-20 mt-auto flex items-end justify-between gap-4 px-4 pb-[calc(1.25rem+env(safe-area-inset-bottom))] sm:px-8 sm:pb-[calc(2rem+env(safe-area-inset-bottom))] md:px-10 md:pb-[calc(2.5rem+env(safe-area-inset-bottom))]">
+      <div className="relative z-20 mt-auto flex flex-col items-start gap-4 px-4 pb-[calc(1.25rem+env(safe-area-inset-bottom))] sm:flex-row sm:items-end sm:justify-between sm:px-8 sm:pb-[calc(2rem+env(safe-area-inset-bottom))] md:px-10 md:pb-[calc(2.5rem+env(safe-area-inset-bottom))]">
         <FadeIn delay={0.35} y={20}>
           <p className="max-w-[160px] text-xs font-light uppercase leading-snug tracking-wide text-foreground sm:max-w-[220px] md:max-w-[260px]" style={{ fontSize: "clamp(0.75rem, 1.4vw, 1.5rem)" }}>a developer, game modder and designer crafting clean, creative projects</p>
         </FadeIn>
