@@ -10,7 +10,7 @@ const ContactSection = () => (
     <FadeIn delay={0} y={40}>
       <h2
         className="hero-heading font-black uppercase leading-none tracking-tight"
-        style={{ fontSize: "clamp(3rem, 12vw, 160px)" }}
+        style={{ fontSize: "clamp(2.65rem, 11vw, 160px)" }}
       >
         Contact me
       </h2>
