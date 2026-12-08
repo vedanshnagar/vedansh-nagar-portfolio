@@ -12,7 +12,7 @@ const AboutSection = () => {
   return (
     <section
       id="about"
-      className="section-anchor relative flex min-h-[100svh] w-full items-center justify-center overflow-hidden px-5 py-24 sm:px-8 sm:py-28 md:px-10 md:py-32"
+      className="section-anchor relative flex min-h-[100svh] w-full items-center justify-center overflow-hidden px-4 py-20 sm:px-8 sm:py-24 md:px-10 md:py-32"
     >
       {/* Decorative corner images */}
       <FadeIn
@@ -69,7 +69,7 @@ const AboutSection = () => {
         <div className="flex w-full flex-col items-center gap-10 sm:gap-14 md:gap-20">
           <AnimatedText
             text={ABOUT_TEXT}
-            className="w-full max-w-[560px] px-1 text-foreground text-center font-medium leading-relaxed [overflow-wrap:normal]"
+            className="w-full max-w-[560px] px-1 text-center font-medium leading-relaxed text-foreground [overflow-wrap:normal] [word-break:normal]"
             style={{ fontSize: "clamp(1rem, 2vw, 1.35rem)" }}
           />
           <ContactButton />
