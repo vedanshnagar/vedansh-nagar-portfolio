@@ -67,7 +67,7 @@ const HeroSection = () => {
   return (
     <section className="relative flex h-screen flex-col overflow-x-clip">
       <FadeIn delay={0} y={-20} as="nav" className="fixed inset-x-0 top-0 z-50 px-4 pt-4 sm:px-6 sm:pt-6 md:px-10">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-2xl border border-foreground/10 bg-background/80 px-4 py-3 shadow-[0_8px_35px_rgba(0,0,0,0.12)] backdrop-blur-md sm:rounded-full sm:px-6">
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-2xl border border-foreground/10 bg-background/80 px-4 py-3 shadow-nav backdrop-blur-md sm:rounded-full sm:px-6">
           <a href="#top" onClick={closeMenu} aria-label="Vedansh Nagar home" className="group flex shrink-0 items-center gap-2.5">
             <span className="flex h-8 w-8 items-center justify-center rounded-full border border-foreground/20 text-xs font-bold text-foreground transition-colors group-hover:border-accent">VN</span>
             <span className="hidden text-xs font-semibold uppercase tracking-[0.12em] text-foreground sm:block sm:text-sm">Vedansh Nagar</span>
