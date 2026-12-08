@@ -93,9 +93,9 @@ const HeroSection = () => {
       </FadeIn>
 
       <div className="w-full overflow-hidden px-3 pt-24 sm:px-5 sm:pt-28">
-        <FadeIn delay={0.15} y={40} className="w-full">
-          <h1 className="hero-heading mx-auto mt-4 w-full max-w-full break-words px-1 text-center text-[clamp(1.65rem,8.2vw,8rem)] font-black uppercase leading-[0.98] tracking-[-0.055em] sm:mt-4 sm:px-2 md:-mt-5">Hi, i&apos;m vedansh</h1>
-        </FadeIn>
+        <div className="w-full">
+          <h1 className="hero-heading mx-auto mt-4 w-full max-w-full px-1 text-center text-[clamp(1.55rem,8.2vw,8rem)] font-black uppercase leading-[1.05] tracking-[-0.055em] sm:mt-4 sm:px-2 md:-mt-5">Hi, i&apos;m vedansh</h1>
+        </div>
       </div>
 
       <Magnet padding={150} strength={3} activeTransition="transform 0.3s ease-out" inactiveTransition="transform 0.6s ease-in-out" className="absolute left-1/2 top-[57%] z-10 h-[clamp(260px,48svh,380px)] w-[clamp(210px,68vw,280px)] -translate-x-1/2 -translate-y-1/2 sm:top-auto sm:bottom-0 sm:h-auto sm:max-h-none sm:w-[min(34vw,300px)] sm:translate-y-0 lg:w-[340px]">
