@@ -6,7 +6,7 @@ const ContactButton = ({ className = "" }: ContactButtonProps) => {
   return (
     <a
       href="mailto:vedu9622@gmail.com"
-      className={`inline-block rounded-full text-white font-medium uppercase tracking-widest px-8 py-3 sm:px-10 sm:py-3.5 md:px-12 md:py-4 text-xs sm:text-sm md:text-base transition-transform duration-200 hover:scale-105 ${className}`}
+      className={`inline-block rounded-full text-white font-medium uppercase tracking-widest px-6 py-3 text-center text-[11px] sm:px-10 sm:py-3.5 sm:text-sm md:px-12 md:py-4 md:text-base transition-transform duration-200 hover:scale-105 ${className}`}
       style={{
         background:
           "linear-gradient(123deg, var(--color-gradient-start) 7%, var(--color-accent) 37%, var(--color-gradient-mid) 72%, var(--color-gradient-end) 100%)",
