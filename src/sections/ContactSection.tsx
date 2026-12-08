@@ -5,7 +5,7 @@ import ContactButton from "../components/ContactButton";
 const ContactSection = () => (
   <section
     id="contact"
-    className="relative bg-[#0C0C0C] rounded-t-[40px] sm:rounded-t-[50px] md:rounded-t-[60px] -mt-10 sm:-mt-12 md:-mt-14 z-10 px-5 sm:px-8 md:px-10 pt-20 sm:pt-24 md:pt-28 pb-20 flex flex-col items-center text-center gap-10"
+    className="section-anchor relative bg-background rounded-t-[40px] sm:rounded-t-[50px] md:rounded-t-[60px] -mt-10 sm:-mt-12 md:-mt-14 z-10 px-5 sm:px-8 md:px-10 pt-20 sm:pt-24 md:pt-28 pb-20 flex flex-col items-center text-center gap-10"
   >
     <FadeIn delay={0} y={40}>
       <h2
