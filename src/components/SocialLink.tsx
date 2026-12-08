@@ -28,7 +28,7 @@ const SocialLink = ({ platform, href, label }: SocialLinkProps) => (
     href={href}
     target="_blank"
     rel="noopener noreferrer"
-    className="inline-flex items-center gap-3 rounded-full border-2 border-[#D7E2EA] text-[#D7E2EA] font-medium tracking-wide px-6 py-3 text-sm sm:text-base transition-colors duration-200 hover:bg-[#D7E2EA]/10"
+    className="inline-flex items-center gap-3 rounded-full border-2 border-foreground text-foreground font-medium tracking-wide px-6 py-3 text-sm sm:text-base transition-colors duration-200 hover:bg-foreground/10"
   >
     {ICONS[platform]}
     <span>{label}</span>
