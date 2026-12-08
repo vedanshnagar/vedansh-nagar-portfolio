@@ -60,7 +60,7 @@ const AboutSection = () => {
         <FadeIn delay={0} y={40}>
           <h2
             className="hero-heading font-black uppercase leading-none tracking-tight"
-            style={{ fontSize: "clamp(3rem, 12vw, 160px)" }}
+            style={{ fontSize: "clamp(2.65rem, 11vw, 160px)" }}
           >
             About me
           </h2>
@@ -69,7 +69,7 @@ const AboutSection = () => {
         <div className="flex w-full flex-col items-center gap-10 sm:gap-14 md:gap-20">
           <AnimatedText
             text={ABOUT_TEXT}
-            className="text-foreground font-medium text-center leading-relaxed max-w-[560px]"
+            className="w-full max-w-[560px] px-1 text-foreground text-center font-medium leading-relaxed [overflow-wrap:normal]"
             style={{ fontSize: "clamp(1rem, 2vw, 1.35rem)" }}
           />
           <ContactButton />
