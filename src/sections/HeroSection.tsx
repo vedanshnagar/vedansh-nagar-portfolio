@@ -20,7 +20,7 @@ const HeroSection = () => {
   const menuContainerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const sections = ["top", ...NAV_LINKS.map((link) => link.id)]
+    const sections = [...new Set(NAV_LINKS.map((link) => link.id))]
       .map((id) => document.getElementById(id))
       .filter((section): section is HTMLElement => section !== null);
     const observer = new IntersectionObserver(
