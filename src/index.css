@@ -51,11 +51,31 @@ body,
 }
 
 body {
+  min-width: 320px;
   overflow-x: clip;
 }
 
 .section-anchor {
-  scroll-margin-top: calc(6rem + env(safe-area-inset-top));
+  scroll-margin-top: calc(5.5rem + env(safe-area-inset-top));
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+#root {
+  width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+}
+
+@media (max-width: 639px) {
+  .section-anchor {
+    scroll-margin-top: calc(5rem + env(safe-area-inset-top));
+  }
 }
 
 .hero-heading {
