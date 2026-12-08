@@ -100,7 +100,7 @@ const HeroSection = () => {
         </FadeIn>
       </Magnet>
 
-      <div className="relative z-20 mt-auto flex items-end justify-between px-6 pb-7 sm:px-8 sm:pb-8 md:px-10 md:pb-10">
+      <div className="relative z-20 mt-auto flex items-end justify-between px-6 pb-[calc(1.75rem+env(safe-area-inset-bottom))] sm:px-8 sm:pb-[calc(2rem+env(safe-area-inset-bottom))] md:px-10 md:pb-[calc(2.5rem+env(safe-area-inset-bottom))]">
         <FadeIn delay={0.35} y={20}>
           <p className="max-w-[160px] text-xs font-light uppercase leading-snug tracking-wide text-foreground sm:max-w-[220px] md:max-w-[260px]" style={{ fontSize: "clamp(0.75rem, 1.4vw, 1.5rem)" }}>a developer, game modder and designer crafting clean, creative projects</p>
         </FadeIn>
