@@ -22,7 +22,7 @@ const handleDownload = async (e: React.MouseEvent<HTMLAnchorElement>) => {
 const ResumeSection = () => (
   <section
     id="resume"
-    className="section-anchor relative flex w-full flex-col items-center justify-center gap-8 px-5 pb-12 pt-28 text-center sm:gap-12 sm:px-8 sm:pb-16 sm:pt-32 md:gap-14 md:px-10 md:pt-40"
+    className="section-anchor relative flex w-full flex-col items-center justify-center gap-7 px-4 pb-12 pt-24 text-center sm:gap-10 sm:px-8 sm:pb-16 sm:pt-32 md:gap-14 md:px-10 md:pt-40"
   >
     <FadeIn delay={0} y={40}>
       <h2
@@ -41,12 +41,12 @@ const ResumeSection = () => (
       </p>
     </FadeIn>
     <FadeIn delay={0.2} y={30}>
-      <div className="flex w-full flex-col flex-wrap items-center justify-center gap-3 sm:w-auto sm:flex-row sm:gap-6">
+      <div className="flex w-full max-w-xl flex-col flex-wrap items-stretch justify-center gap-3 sm:w-auto sm:flex-row sm:items-center sm:gap-4 md:gap-6">
         <a
           href={RESUME_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className={btn}
+          className={`${btn} w-full text-center sm:w-auto`}
           style={{
             background:
               "linear-gradient(123deg, var(--color-gradient-start) 7%, var(--color-accent) 37%, var(--color-gradient-mid) 72%, var(--color-gradient-end) 100%)",
@@ -61,7 +61,7 @@ const ResumeSection = () => (
           href={RESUME_URL}
           download="Vedansh_Nagar_Resume.pdf"
           onClick={handleDownload}
-          className={`${btn} border-2 border-foreground !text-foreground hover:bg-foreground/10`}
+          className={`${btn} w-full border-2 border-foreground text-center !text-foreground hover:bg-foreground/10 sm:w-auto`}
         >
           Download Resume
         </a>
