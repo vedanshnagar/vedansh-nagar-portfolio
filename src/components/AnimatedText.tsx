@@ -1,5 +1,5 @@
 import { useRef } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 
 interface AnimatedTextProps {
   text: string;
@@ -18,9 +18,10 @@ const Word = ({ word, index, total, progress }: WordProps) => {
   const start = index / total;
   const end = start + 1 / total;
   const opacity = useTransform(progress, [start, end], [0.2, 1]);
+  const shouldReduceMotion = useReducedMotion();
 
   return (
-    <motion.span className="inline-block whitespace-nowrap" style={{ opacity }}>
+    <motion.span className="inline-block whitespace-nowrap" style={{ opacity: shouldReduceMotion ? 1 : opacity }}>
       {word}
     </motion.span>
   );
