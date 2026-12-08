@@ -12,7 +12,7 @@ const AboutSection = () => {
   return (
     <section
       id="about"
-      className="section-anchor relative min-h-screen flex items-center justify-center px-5 sm:px-8 md:px-10 py-20 overflow-hidden"
+      className="section-anchor relative flex min-h-[100svh] w-full items-center justify-center overflow-hidden px-5 py-24 sm:px-8 sm:py-28 md:px-10 md:py-32"
     >
       {/* Decorative corner images */}
       <FadeIn
@@ -20,7 +20,7 @@ const AboutSection = () => {
         x={-80}
         y={0}
         duration={0.9}
-        className="absolute top-[4%] left-[1%] sm:left-[2%] md:left-[4%] w-[120px] sm:w-[160px] md:w-[210px] z-0"
+        className="absolute left-[2%] top-[5%] z-0 hidden w-[120px] sm:block sm:w-[140px] md:left-[4%] md:w-[210px]"
       >
         <img src={`${IMG_BASE}/moon_icon.11395d36.png`} alt="" className="w-full h-auto" />
       </FadeIn>
@@ -30,7 +30,7 @@ const AboutSection = () => {
         x={80}
         y={0}
         duration={0.9}
-        className="absolute top-[4%] right-[1%] sm:right-[2%] md:right-[4%] w-[120px] sm:w-[160px] md:w-[210px] z-0"
+        className="absolute right-[2%] top-[5%] z-0 hidden w-[120px] sm:block sm:w-[140px] md:right-[4%] md:w-[210px]"
       >
         <img src={`${IMG_BASE}/lego_icon-1.703bb594.png`} alt="" className="w-full h-auto" />
       </FadeIn>
@@ -40,7 +40,7 @@ const AboutSection = () => {
         x={-80}
         y={0}
         duration={0.9}
-        className="absolute bottom-[8%] left-[3%] sm:left-[6%] md:left-[10%] w-[100px] sm:w-[140px] md:w-[180px] z-0"
+        className="absolute bottom-[8%] left-[3%] z-0 hidden w-[100px] sm:block sm:w-[120px] md:left-[10%] md:w-[180px]"
       >
         <img src={`${IMG_BASE}/p59_1.4659672e.png`} alt="" className="w-full h-auto" />
       </FadeIn>
@@ -50,13 +50,13 @@ const AboutSection = () => {
         x={80}
         y={0}
         duration={0.9}
-        className="absolute bottom-[8%] right-[3%] sm:right-[6%] md:right-[10%] w-[130px] sm:w-[170px] md:w-[220px] z-0"
+        className="absolute bottom-[8%] right-[3%] z-0 hidden w-[130px] sm:block sm:w-[150px] md:right-[10%] md:w-[220px]"
       >
         <img src={`${IMG_BASE}/Group_134-1.2e04f3ce.png`} alt="" className="w-full h-auto" />
       </FadeIn>
 
       {/* Central content */}
-      <div className="relative z-10 flex flex-col items-center text-center gap-10 sm:gap-14 md:gap-16 max-w-4xl mx-auto">
+      <div className="relative z-10 mx-auto flex w-full max-w-4xl flex-col items-center gap-8 px-1 text-center sm:gap-12 md:gap-16">
         <FadeIn delay={0} y={40}>
           <h2
             className="hero-heading font-black uppercase leading-none tracking-tight"
@@ -66,7 +66,7 @@ const AboutSection = () => {
           </h2>
         </FadeIn>
 
-        <div className="flex flex-col items-center gap-16 sm:gap-20 md:gap-24">
+        <div className="flex w-full flex-col items-center gap-10 sm:gap-14 md:gap-20">
           <AnimatedText
             text={ABOUT_TEXT}
             className="text-foreground font-medium text-center leading-relaxed max-w-[560px]"
