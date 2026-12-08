@@ -16,6 +16,7 @@ const HeroSection = () => {
   const [activeSection, setActiveSection] = useState("top");
   const [menuOpen, setMenuOpen] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
+  const menuContainerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const sections = ["top", ...NAV_LINKS.map((link) => link.id)]
@@ -45,7 +46,7 @@ const HeroSection = () => {
       }
     };
     const handleOutsideClick = (event: PointerEvent) => {
-      if (event.target instanceof Element && !event.target.closest("nav")) setMenuOpen(false);
+      if (event.target instanceof Node && !menuContainerRef.current?.contains(event.target)) setMenuOpen(false);
     };
     document.addEventListener("keydown", handleKeyDown);
     document.addEventListener("pointerdown", handleOutsideClick);
@@ -67,7 +68,8 @@ const HeroSection = () => {
   return (
     <section id="top" className="section-anchor relative flex h-screen flex-col overflow-x-clip">
       <FadeIn delay={0} y={-20} as="nav" className="fixed inset-x-0 top-0 z-50 px-4 sm:px-6 md:px-10" style={{ paddingTop: "calc(1rem + env(safe-area-inset-top))", paddingLeft: "calc(1rem + env(safe-area-inset-left))", paddingRight: "calc(1rem + env(safe-area-inset-right))" }}>
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-2xl border border-foreground/10 bg-background/80 px-4 py-3 shadow-nav backdrop-blur-md sm:rounded-full sm:px-6">
+        <div ref={menuContainerRef} className="mx-auto max-w-6xl">
+        <div className="flex items-center justify-between gap-3 rounded-2xl border border-foreground/10 bg-background/80 px-4 py-3 shadow-nav backdrop-blur-md sm:rounded-full sm:px-6">
           <a href="#top" onClick={closeMenu} aria-label="Vedansh Nagar home" aria-current={activeSection === "top" ? "page" : undefined} className={`group flex shrink-0 items-center gap-2.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground ${activeSection === "top" ? "text-foreground" : ""}`}>
             <span className="flex h-8 w-8 items-center justify-center rounded-full border border-foreground/20 text-xs font-bold text-foreground transition-colors group-hover:border-accent">VN</span>
             <span className="hidden text-xs font-semibold uppercase tracking-[0.12em] text-foreground sm:block sm:text-sm">Vedansh Nagar</span>
@@ -85,6 +87,7 @@ const HeroSection = () => {
           {NAV_LINKS.map((link) => (
             <a key={link.id} href={`#${link.id}`} tabIndex={menuOpen ? 0 : -1} onClick={closeMenu} className={`block rounded-xl px-4 py-3 text-sm font-medium uppercase tracking-[0.08em] ${activeSection === link.id ? "bg-foreground/10 text-foreground" : "text-muted-light hover:bg-foreground/10 hover:text-foreground"}`}>{link.label}</a>
           ))}
+        </div>
         </div>
       </FadeIn>
 
