@@ -27,7 +27,7 @@ const ServicesSection = () => {
   }, [query]);
 
   return (
-    <section id="skills" className="section-anchor relative overflow-hidden rounded-t-[40px] bg-background px-5 py-20 text-foreground sm:rounded-t-[50px] sm:px-8 sm:py-24 md:rounded-t-[60px] md:px-10 md:py-32">
+    <section id="skills" className="section-anchor relative overflow-hidden rounded-t-[28px] bg-background px-4 py-16 text-foreground sm:rounded-t-[50px] sm:px-8 sm:py-24 md:rounded-t-[60px] md:px-10 md:py-32">
       <div className="relative z-10 mx-auto w-full max-w-6xl min-w-0">
         <FadeIn delay={0} y={35}>
           <div className="mb-10 flex flex-col gap-6 md:mb-12 md:flex-row md:items-end md:justify-between">
@@ -75,10 +75,10 @@ const ServicesSection = () => {
             <p className="mt-2 text-sm text-muted-light">Try another name or press Esc to clear your search.</p>
           </div>
         ) : (
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 sm:gap-4">
+          <div className="grid grid-cols-1 gap-3 min-[520px]:grid-cols-2 lg:grid-cols-3 sm:gap-4">
             {techStack.map((category, index) => (
               <FadeIn key={category.id} delay={index * 0.04} y={24}>
-                <article className="group relative h-full min-h-[210px] overflow-hidden rounded-2xl border border-foreground/15 bg-foreground/5 p-5 transition-colors duration-300 hover:border-foreground/30 sm:p-6">
+                <article className="group relative h-full min-h-[190px] overflow-hidden rounded-2xl border border-foreground/15 bg-foreground/5 p-5 transition-colors duration-300 hover:border-foreground/30 sm:p-6">
                   <div className="mb-7">
                     <p className="mb-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-light">{category.description}</p>
                     <h3 className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">{category.title}</h3>
