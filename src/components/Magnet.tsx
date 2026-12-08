@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useReducedMotion } from "framer-motion";
 
 interface MagnetProps {
   children: ReactNode;
@@ -18,10 +19,12 @@ const Magnet = ({
   className,
 }: MagnetProps) => {
   const magnetRef = useRef<HTMLDivElement>(null);
+  const shouldReduceMotion = useReducedMotion();
   const [isActive, setIsActive] = useState(false);
   const [translate, setTranslate] = useState({ x: 0, y: 0 });
 
   useEffect(() => {
+    if (shouldReduceMotion) return;
     const handleMouseMove = (e: MouseEvent) => {
       const el = magnetRef.current;
       if (!el) return;
@@ -54,14 +57,14 @@ const Magnet = ({
 
     window.addEventListener("mousemove", handleMouseMove);
     return () => window.removeEventListener("mousemove", handleMouseMove);
-  }, [padding, strength]);
+  }, [padding, strength, shouldReduceMotion]);
 
   return (
     <div ref={magnetRef} className={className}>
       <div
         style={{
           transform: `translate3d(${translate.x}px, ${translate.y}px, 0)`,
-          transition: isActive ? activeTransition : inactiveTransition,
+          transition: shouldReduceMotion ? "none" : isActive ? activeTransition : inactiveTransition,
           willChange: "transform",
         }}
       >
