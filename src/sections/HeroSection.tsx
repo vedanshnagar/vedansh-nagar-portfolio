@@ -65,10 +65,10 @@ const HeroSection = () => {
     }`;
 
   return (
-    <section className="relative flex h-screen flex-col overflow-x-clip">
-      <FadeIn delay={0} y={-20} as="nav" className="fixed inset-x-0 top-0 z-50 px-4 pt-4 sm:px-6 sm:pt-6 md:px-10">
+    <section id="top" className="section-anchor relative flex h-screen flex-col overflow-x-clip">
+      <FadeIn delay={0} y={-20} as="nav" className="fixed inset-x-0 top-0 z-50 px-4 sm:px-6 md:px-10" style={{ paddingTop: "calc(1rem + env(safe-area-inset-top))", paddingLeft: "calc(1rem + env(safe-area-inset-left))", paddingRight: "calc(1rem + env(safe-area-inset-right))" }}>
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-2xl border border-foreground/10 bg-background/80 px-4 py-3 shadow-nav backdrop-blur-md sm:rounded-full sm:px-6">
-          <a href="#top" onClick={closeMenu} aria-label="Vedansh Nagar home" className="group flex shrink-0 items-center gap-2.5">
+          <a href="#top" onClick={closeMenu} aria-label="Vedansh Nagar home" aria-current={activeSection === "top" ? "page" : undefined} className={`group flex shrink-0 items-center gap-2.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground ${activeSection === "top" ? "text-foreground" : ""}`}>
             <span className="flex h-8 w-8 items-center justify-center rounded-full border border-foreground/20 text-xs font-bold text-foreground transition-colors group-hover:border-accent">VN</span>
             <span className="hidden text-xs font-semibold uppercase tracking-[0.12em] text-foreground sm:block sm:text-sm">Vedansh Nagar</span>
           </a>
@@ -81,16 +81,16 @@ const HeroSection = () => {
             {menuOpen ? <X size={20} aria-hidden="true" /> : <Menu size={20} aria-hidden="true" />}
           </button>
         </div>
-        <div id="mobile-navigation" className={`mx-auto mt-2 max-w-6xl overflow-hidden rounded-2xl border border-foreground/10 bg-background/95 p-2 shadow-nav backdrop-blur-md transition-all duration-200 sm:hidden ${menuOpen ? "pointer-events-auto visible translate-y-0 opacity-100" : "pointer-events-none invisible -translate-y-2 opacity-0"}`} aria-hidden={!menuOpen}>
+        <div id="mobile-navigation" className={`mx-auto mt-2 max-w-6xl overflow-hidden rounded-2xl border border-foreground/10 bg-background/95 p-2 shadow-nav backdrop-blur-md transition-all duration-200 motion-reduce:transition-none sm:hidden ${menuOpen ? "pointer-events-auto visible translate-y-0 opacity-100" : "pointer-events-none invisible -translate-y-2 opacity-0"}`} aria-hidden={!menuOpen} inert={!menuOpen}>
           {NAV_LINKS.map((link) => (
             <a key={link.id} href={`#${link.id}`} tabIndex={menuOpen ? 0 : -1} onClick={closeMenu} className={`block rounded-xl px-4 py-3 text-sm font-medium uppercase tracking-[0.08em] ${activeSection === link.id ? "bg-foreground/10 text-foreground" : "text-muted-light hover:bg-foreground/10 hover:text-foreground"}`}>{link.label}</a>
           ))}
         </div>
       </FadeIn>
 
-      <div className="w-full overflow-hidden pt-28" id="top">
+      <div className="w-full overflow-hidden px-3 pt-28 sm:px-5">
         <FadeIn delay={0.15} y={40} className="w-full">
-          <h1 className="hero-heading mt-6 w-full whitespace-nowrap text-[11vw] font-black uppercase leading-none tracking-tight sm:mt-4 sm:text-[12vw] md:-mt-5 md:text-[11.5vw] lg:text-[12vw]">Hi, i&apos;m vedansh</h1>
+          <h1 className="hero-heading mt-6 w-full whitespace-nowrap text-center text-[clamp(2rem,9vw,8rem)] font-black uppercase leading-none tracking-[-0.045em] sm:mt-4 md:-mt-5">Hi, i&apos;m vedansh</h1>
         </FadeIn>
       </div>
 
