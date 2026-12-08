@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from "framer-motion";
-import type { ReactNode, ElementType } from "react";
+import type { ReactNode, ElementType, CSSProperties } from "react";
 
 interface FadeInProps {
   children: ReactNode;
@@ -8,6 +8,7 @@ interface FadeInProps {
   x?: number;
   y?: number;
   className?: string;
+  style?: CSSProperties;
   as?: ElementType;
 }
 
@@ -20,6 +21,7 @@ const FadeIn = ({
   x = 0,
   y = 30,
   className,
+  style,
   as = "div",
 }: FadeInProps) => {
   const shouldReduceMotion = useReducedMotion();
@@ -28,6 +30,7 @@ const FadeIn = ({
   return (
     <MotionComponent
       className={className}
+      style={style}
       initial={shouldReduceMotion ? false : { opacity: 0, x, y }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
       viewport={{ once: true, margin: "50px", amount: 0 }}
