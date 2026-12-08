@@ -7,27 +7,22 @@ interface AnimatedTextProps {
   style?: React.CSSProperties;
 }
 
-interface CharProps {
-  char: string;
+interface WordProps {
+  word: string;
   index: number;
   total: number;
   progress: import("framer-motion").MotionValue<number>;
 }
 
-const Char = ({ char, index, total, progress }: CharProps) => {
+const Word = ({ word, index, total, progress }: WordProps) => {
   const start = index / total;
   const end = start + 1 / total;
   const opacity = useTransform(progress, [start, end], [0.2, 1]);
 
   return (
-    <span style={{ position: "relative", display: "inline-block" }}>
-      <span style={{ visibility: "hidden" }}>{char === " " ? "\u00A0" : char}</span>
-      <motion.span
-        style={{ position: "absolute", left: 0, top: 0, opacity }}
-      >
-        {char === " " ? "\u00A0" : char}
-      </motion.span>
-    </span>
+    <motion.span className="inline-block whitespace-nowrap" style={{ opacity }}>
+      {word}
+    </motion.span>
   );
 };
 
@@ -37,19 +32,15 @@ const AnimatedText = ({ text, className = "", style }: AnimatedTextProps) => {
     target: ref,
     offset: ["start 0.8", "end 0.2"],
   });
-
-  const chars = text.split("");
+  const words = text.trim().split(/\s+/);
 
   return (
     <p ref={ref} className={className} style={style}>
-      {chars.map((char, i) => (
-        <Char
-          key={i}
-          char={char}
-          index={i}
-          total={chars.length}
-          progress={scrollYProgress}
-        />
+      {words.map((word, index) => (
+        <span key={`${word}-${index}`}>
+          <Word word={word} index={index} total={words.length} progress={scrollYProgress} />
+          {index < words.length - 1 ? " " : null}
+        </span>
       ))}
     </p>
   );
