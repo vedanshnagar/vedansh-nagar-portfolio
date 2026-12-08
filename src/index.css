@@ -26,6 +26,8 @@
   --color-scrollbar-rgb: 58 58 58;
   --color-foreground: #d7e2ea;
   --color-white: #ffffff;
+  --color-white-rgb: 255 255 255;
+  --shadow-navbar: 0 8px 35px rgba(0, 0, 0, 0.12);
   --color-muted: #b9c4cc;
   --color-heading-start: #646973;
   --color-heading-end: #bbccd7;
