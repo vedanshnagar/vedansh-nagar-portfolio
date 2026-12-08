@@ -4,6 +4,26 @@
 
 :root {
   --color-background: #0c0c0c;
+  --color-background-rgb: 12 12 12;
+  --color-foreground-rgb: 215 226 234;
+  --color-muted-rgb: 185 196 204;
+  --color-accent-rgb: 182 0 168;
+  --color-surface-rgb: 243 242 238;
+  --color-ink-rgb: 16 16 16;
+  --color-muted-1-rgb: 119 119 119;
+  --color-muted-2-rgb: 102 102 102;
+  --color-muted-3-rgb: 153 153 153;
+  --color-muted-4-rgb: 160 160 160;
+  --color-chip-rgb: 246 246 244;
+  --color-chip-text-rgb: 69 69 69;
+  --color-accent-hover-rgb: 142 0 132;
+  --color-heading-start-rgb: 100 105 115;
+  --color-heading-end-rgb: 187 204 215;
+  --color-gradient-start-rgb: 24 1 31;
+  --color-gradient-mid-rgb: 118 33 176;
+  --color-gradient-end-rgb: 190 76 0;
+  --color-gradient-shadow-rgb: 119 33 177;
+  --color-scrollbar-rgb: 58 58 58;
   --color-foreground: #d7e2ea;
   --color-white: #ffffff;
   --color-muted: #b9c4cc;
