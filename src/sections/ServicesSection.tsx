@@ -1,11 +1,11 @@
 import FadeIn from "../components/FadeIn";
 
 const SERVICES = [
-  { number: "01", name: "Languages", description: "Python, JavaScript, HTML, CSS." },
-  { number: "02", name: "Frameworks & Libraries", description: "Tailwind CSS, Typed.js." },
-  { number: "03", name: "Tools", description: "Git, GitHub Actions, Gradle, Vercel." },
+  { number: "01", name: "Languages", description: "HTML, CSS, JavaScript, TypeScript, Python, Java, C, C++, C#, Kotlin, Rust." },
+  { number: "02", name: "Frameworks & Libraries", description: "React, Next.js, Node.js, Tailwind CSS, Vite, Typed.js." },
+  { number: "03", name: "Tools", description: "Git, GitHub, GitHub Actions, Gradle, Firebase, Cloudflare, Vercel." },
   { number: "04", name: "Minecraft", description: "Minecraft Java, Fabric modding, modpacks and texture packs." },
-  { number: "05", name: "Design & Video", description: "Illustrator, Photoshop, After Effects, Premiere Pro, Adobe Creative Suite." },
+  { number: "05", name: "Design & Video", description: "Photoshop, Illustrator, After Effects, Premiere Pro, Lightroom, Canva, Figma." },
   { number: "06", name: "Community", description: "Discord server management." },
 ];
 
