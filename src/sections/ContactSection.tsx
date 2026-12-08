@@ -18,7 +18,7 @@ const ContactSection = () => (
     <FadeIn delay={0.1} y={30}>
       <a
         href="mailto:vedu9622@gmail.com"
-        className="max-w-full break-all text-foreground font-medium transition-opacity hover:opacity-70"
+        className="max-w-full font-medium text-foreground transition-opacity hover:opacity-70 [overflow-wrap:anywhere]"
         style={{ fontSize: "clamp(1.1rem, 3vw, 2.2rem)" }}
       >
         vedu9622@gmail.com
