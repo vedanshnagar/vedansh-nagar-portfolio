@@ -3,7 +3,7 @@ import FadeIn from "../components/FadeIn";
 import Magnet from "../components/Magnet";
 import ContactButton from "../components/ContactButton";
 
-const NAV_LINKS = ["Resume", "About", "Projects", "Skills", "Contact"];
+const NAV_LINKS = ["Resume", "About", "Skills", "Contact"];
 
 
 
