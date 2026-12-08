@@ -3,7 +3,7 @@ import FadeIn from "../components/FadeIn";
 const RESUME_URL = "/Vedansh_Nagar_Resume.pdf";
 
 const btn =
-  "inline-block rounded-full text-white font-medium uppercase tracking-widest px-8 py-3 sm:px-10 sm:py-3.5 md:px-12 md:py-4 text-xs sm:text-sm md:text-base transition-transform duration-200 hover:scale-105";
+  "inline-flex min-h-12 items-center justify-center rounded-full px-6 py-3 text-center text-xs font-medium uppercase tracking-widest text-white transition-transform duration-200 hover:scale-105 sm:px-10 sm:py-3.5 sm:text-sm md:px-12 md:py-4 md:text-base";
 
 const handleDownload = async (e: React.MouseEvent<HTMLAnchorElement>) => {
   e.preventDefault();
