@@ -79,6 +79,9 @@ canvas {
 }
 
 .hero-heading {
+  font-family: "Poppins", sans-serif;
+  font-style: italic;
+  font-weight: 900;
   background: linear-gradient(
     180deg,
     var(--color-heading-start) 0%,
